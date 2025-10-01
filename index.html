@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration syastem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- header section -->
+
+  <header>
+    <h2> * Student Registration form *</h2>
+    <p>Student Registration Edit, Delete Rrcords</p>
+    
+    <nav class="topnav">
+      <a href="#Register">Register</a>
+      <a href="#Records">View Records</a>
+    </nav>
+  </header>
+
+  <!-- main Section -->
+
+  <main>
+
+          <!-- data registration Section -->
+
+    <section class="Registration">
+      <h3>Student Registration</h3>
+      <div class="grid">
+
+        <label>
+          <span>Student Name :</span>
+          <input id="Name" type="text" name="studentname" placeholder="Enter Full Name">
+        </label>
+
+        <label>
+          <span>Student Id :</span>
+          <input id="ID" type="number" name="student id" placeholder="Numeric Id">
+        </label>
+
+        <label>
+          <span>Email Id :</span>
+          <input id="Email" type="email" name="Email" placeholder="abc@gmail.com">
+        </label>
+
+        <label>
+          <span>Contact No :</span>
+          <input id="Contacts" type="text" name="contact" placeholder="10digit 91+">
+        </label>
+      </div>
+
+      <div class="actionbtn">
+        <button id="submit">Add Student</button>
+        <button class="Reset">Reset</button>
+      </div>
+    </section>
+
+           <!-- table data submit section -->
+
+          
+    <section class="submiteddata">
+      <button id="clear">clearAll</button>
+      <div class="data">
+        <h3 class="tableheading">Student Registered Data</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Student name</th>
+              <th>Student Id</th>
+              <th>Email Id</th>
+              <th>Contacts</th>
+              <th>Action Button</th>
+            </tr>
+          </thead>
+          <tbody id="tb">
+            
+              <!-- tabledata added by js -->
+            
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+         <!-- footer section -->
+  <footer id="footer">
+    <i>&copy; & This assignment made for Internshala BY -<B>//Shrinivas...</B></i>
+  </footer>
+
+ <script src="script.js"></script>
+</body>
+
+</html>
