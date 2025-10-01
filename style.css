@@ -1,0 +1,323 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(214, 214, 245);
+    width: auto;
+    height: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 80px;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.topnav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: large;
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(59, 59, 231);
+    padding: 5px;
+}
+
+a:hover {
+    box-shadow: 5px 5px 15px 0px rgb(162, 162, 212);
+    border-radius: 10px;
+    color: rgb(96, 96, 146);
+}
+
+.Registration {
+    border: 2px solid transparent;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    margin: 30px 50px;
+    background-color: rgb(183, 183, 224);
+    box-shadow: 10px 10px 10px 20px rgba(231, 173, 173, 0.1);
+    transition: box-shadow 0.5s ease, transform 0.5s ease;
+}
+
+.Registration:hover {
+    box-shadow: 0px 0px 20px 1px rgb(160, 146, 141);
+    transform: translateY(-5px);
+}
+
+h3 {
+    text-align: center;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 20px;
+    padding: 20px;
+    font-weight: 600;
+    font-size: large;
+}
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+}
+
+input:hover {
+    box-shadow: 0px 8px 15px rgba(101, 67, 67, 0.2);
+
+}
+
+.actionbtn {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px;
+    gap: 10px;
+}
+
+button {
+    padding: 10px;
+    width: 70px;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    background-color: rgb(125, 125, 205);
+    color: white;
+    font-weight: 600;
+}
+
+button:hover {
+    box-shadow: 0px 8px 15px rgba(101, 67, 67, 0.2);
+    background-color: rgb(222, 117, 117);
+}
+
+#submit {
+    background-color: rgb(105, 105, 231);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+#submit:hover {
+    background-color: rgb(97, 97, 216);
+    box-shadow: 0px 8px 15px rgba(101, 67, 67, 0.2);
+
+}
+
+.Reset {
+    background-color: rgb(77, 77, 100);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+.Reset:hover {
+    background-color: rgb(100, 100, 105);
+    box-shadow: 0px 8px 15px rgba(101, 67, 67, 0.2);
+}
+
+.submiteddata {
+    border: 2px solid transparent;
+    width: 700px;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-left: 50px;
+    margin-right: 50px;
+    background-color: rgb(183, 183, 224);
+    box-shadow: 10px 10px 10px 20px rgba(231, 173, 173, 0.1);
+    transition: box-shadow 0.5s ease, transform 0.5s ease;
+}
+
+.submiteddata:hover {
+    box-shadow: 0px 0px 20px 1px rgb(160, 146, 141);
+    transform: translateY(-5px);
+}
+
+#clear {
+    background-color: rgb(165, 68, 68);
+    color: white;
+    font-weight: 600;
+    font-size: 15px;
+    border: 1px solid transparent;
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+#clear:hover {
+    box-shadow: 0px 8px 15px rgba(101, 67, 67, 0.2);
+    background-color: rgb(222, 117, 117);
+}
+
+.data {
+    display: flex;
+    max-height: 300px;
+    flex-direction: column;
+    justify-content: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.tableheading {
+    margin-bottom: 40px;
+}
+
+thead {
+    border: 2px solid transparent;
+    background-color: rgb(151, 151, 219);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+th {
+    border-radius: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+tbody {
+    border: 2px solid transparent;
+    background-color: rgb(151, 151, 219);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+td {
+    border: 2px solid transparent;
+    background-color: rgb(173, 173, 203);
+    border-radius: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 16px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 90px;
+    font-size: large;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* responsive design */
+
+/* For tablets */
+@media screen and (max-width: 1024px) {
+    main {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .Registration,
+    .submiteddata {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    #submit,
+    .Reset,
+    #clear {
+        width: 100%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    td,
+    th {
+        padding: 8px;
+    }
+}
+
+/* For mobile screens */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    .topnav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .Registration,
+    .submiteddata {
+        width: 95%;
+        margin: 10px auto;
+        padding: 15px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    input,
+    button,
+    #submit,
+    .Reset,
+    #clear {
+        width: 100%;
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    table {
+        font-size: 12px;
+        overflow-x: auto;
+        display: block;
+    }
+
+    td,
+    th {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    footer {
+        font-size: 14px;
+        margin-top: 50px;
+    }
+}
